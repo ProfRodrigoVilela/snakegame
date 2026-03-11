@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR"
+<head>
+    <meta charset="UTF-8"
+    <title>Cantina SENAI GO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cantina SENAI GO</h1>
+        <p>Cardápio Digital</p>
+        <div class="topo-acoes">
+            <input type="text" id="busca" placeholder="&#x1F50D; Buscar item">
+            <button onclick="toggleDark()">MODO ESCURO</button>
+        </div>
+    </header>
+    <div class="container">
+        <section class="cardapio-area">
+            <nav>
+                <button onclick="filtrar('todos')">Todos</button>
+                <button onclick="filtrar('lanche')">Lanches</button>
+                <button onclick="filtrar('refeicao')">Refeições</button>
+                <button onclick="filtrar('bebida')">Bebidas</button>
+            </nav>
+            <main id="cardapio"></main>
+        </section>
+        <aside class="carrinho">
+            <h2>&#x1F6D2; Seu Pedido</h2>
+            <ul id="listaCarrinho"></ul>
+            <div class="resumo">
+                <span>Total</span>
+                <strong id="total">R$0,00</strong>
+            </div>
+            <button class="finalizar" onclick="finalizarPedido()">Finalizar no WhatsApp</button>
+        </aside>
+    </div>
+    <script scr="script.js"></script>
+</body>
+</html>
